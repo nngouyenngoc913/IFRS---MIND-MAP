@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IFRS Focus Mindmap – IAS 2 • IAS 16 • IAS 38 • IFRS 9 • IAS 36 • IAS 37</title>
+<style>
+  :root{--bg:#0b1220; --panel:#0f1730; --card:#111d3c; --ink:#eef3ff; --muted:#b3bfd9; --accent:#8be9a5; --accent2:#7cc7ff; --warn:#ffd36e;}
+  *{box-sizing:border-box}
+  body{margin:0; background:radial-gradient(1400px 900px at 0 0,#0e1a36,#080c18); color:var(--ink); font:15px/1.45 Inter, ui-sans-serif, system-ui,-apple-system, Segoe UI, Roboto, Arial, 'Noto Sans', sans-serif;}
+  header{position:sticky; top:0; z-index:10; backdrop-filter:blur(8px); background:linear-gradient(180deg, rgba(8,12,24,.9), rgba(8,12,24,.45)); border-bottom:1px solid rgba(255,255,255,.08);}
+  .wrap{max-width:1200px; margin:0 auto; padding:14px 16px}
+  h1{margin:6px 0 6px; font-size:22px}
+  .toolbar{display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+  .pill{display:inline-flex; gap:8px; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.16); color:var(--muted); background:rgba(255,255,255,.05);}
+  main{padding:18px 16px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03)); border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:14px; margin-bottom:14px}
+  details{margin:6px 0; border-left:2px solid rgba(255,255,255,.08); padding-left:10px}
+  summary{cursor:pointer; list-style:none; padding:6px 8px; border-radius:8px; background:rgba(255,255,255,.05); display:flex; gap:8px; align-items:center}
+  summary::-webkit-details-marker{display:none}
+  .tag{font-size:11px; color:var(--muted); border:1px solid rgba(255,255,255,.18); padding:0 6px; border-radius:999px}
+  ul{margin:6px 0 6px 18px}
+  li{margin:3px 0}
+  table{width:100%; border-collapse:collapse; margin-top:8px; font-variant-numeric:tabular-nums}
+  th,td{border-bottom:1px solid rgba(255,255,255,.10); padding:6px 8px; text-align:left}
+  td.num, th.num{text-align:right}
+  .callout{border-left:4px solid var(--accent); background:rgba(139,233,165,.08); padding:8px 12px; border-radius:10px; margin:8px 0}
+  .xlink a{color:#a0c7ff; text-decoration:none; border:1px dashed rgba(255,255,255,.2); padding:2px 8px; border-radius:999px; font-size:12px; margin-right:8px}
+  footer{opacity:.7; font-size:12px; padding:12px 16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>IFRS Focus Mindmap</h1>
+    <div class="toolbar">
+      <span class="pill">Chuẩn: IAS 2 • IAS 16 • IAS 38 • IFRS 9 • IAS 36 • IAS 37</span>
+      <span class="pill">Khung: Recognize → Measure → Allocate → Present (+PV)</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="grid">
+
+    <div class="card">
+      <h2>IAS 2 – Inventories</h2>
+      <details open>
+        <summary><b>Recognition & Cost</b> <span class="tag">purchase + conversion</span></summary>
+        <ul>
+          <li>Cost gồm: NVL trực tiếp, NC trực tiếp, CPSXC phân bổ bình thường.</li>
+          <li><b>Không</b> gồm: lãng phí bất thường, chi phí lưu kho (trừ khi cần thiết), bán hàng & QLDN.</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>Measurement</b> <span class="tag">LCNRV</span> <span class="tag">FIFO/WA</span></summary>
+        <ul>
+          <li>Hàng tồn kho trình bày theo <b>thấp hơn giữa giá gốc và NRV</b>.</li>
+        </ul>
+        <div class="callout">
+          Ví dụ LCNRV: Cost = 100; NRV = 97 ⇒ <b>ghi nhận 97</b> và <b>trích lập 3</b>.
+        </div>
+        <table>
+          <thead><tr><th></th><th class="num">Số lượng</th><th class="num">Đơn giá</th><th class="num">Giá trị</th></tr></thead>
+          <tbody>
+            <tr><td>Mua đợt 1</td><td class="num">100</td><td class="num">10</td><td class="num">1000</td></tr>
+            <tr><td>Mua đợt 2</td><td class="num">100</td><td class="num">12</td><td class="num">1200</td></tr>
+            <tr><td><b>Tồn cuối kỳ (80)</b> – FIFO</td><td class="num">80</td><td class="num">12</td><td class="num">960</td></tr>
+            <tr><td><b>Tồn cuối kỳ (80)</b> – WA</td><td class="num">80</td><td class="num">11.00</td><td class="num">880.0</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details>
+        <summary><b>Write-down & Reversal</b></summary>
+        <ul><li>Đảo hoàn khi NRV tăng nhưng không vượt quá giá gốc.</li></ul>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>IAS 16 – PPE</h2>
+      <details open>
+        <summary><b>Recognition & Initial Cost</b> <span class="tag">dismantling</span></summary>
+        <ul>
+          <li>Probable lợi ích & cost đo lường được. Giá gốc gồm giá mua, chi phí trực tiếp, <b>PV tháo dỡ/khôi phục</b>.</li>
+          <li>Ví dụ: 1.000 + 100 + 50 = <b>1150</b>.</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>Subsequent</b> – Cost/Revaluation, Depreciation</summary>
+        <div class="callout">
+          Dep SL: (1150−100)/5 = <b>210</b>/năm → sau 2 năm = <b>730</b>.
+          Revalue lên 1150 ⇒ <b>OCI 420</b>. Khấu hao mới: (1150−100)/3 = <b>350</b>/năm.
+        </div>
+        <ul><li>Componentization; giảm giá trị theo IAS 36; bỏ ghi nhận khi thanh lý.</li></ul>
+      </details>
+      <div class="xlink"><a href="#IAS36">Kiểm tra suy giảm (IAS 36)</a></div>
+    </div>
+
+    <div class="card">
+      <h2>IAS 38 – Intangible Assets</h2>
+      <details open>
+        <summary><b>Recognition</b> <span class="tag">research vs development</span></summary>
+        <ul>
+          <li>Nghiên cứu: chi phí. Phát triển: vốn hóa khi thoả <b>6 điều kiện</b> (tính khả thi kỹ thuật, ý định, khả năng sử dụng/bán, cách tạo lợi ích KT, nguồn lực, đo được).</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>Ví dụ</b> – R&D và khấu hao</summary>
+        <ul>
+          <li>R: 200 → P/L; D: 600 → tài sản; khấu hao 5 năm = <b>120</b>/năm.</li>
+          <li>Life không xác định: không khấu hao, kiểm tra suy giảm định kỳ.</li>
+        </ul>
+      </details>
+      <div class="xlink"><a href="#IAS36">Suy giảm vô hình → IAS 36</a></div>
+    </div>
+
+    <div class="card">
+      <h2>IFRS 9 – Financial Instruments</h2>
+      <details open>
+        <summary><b>Classification</b></summary>
+        <ul>
+          <li>TSTC: AC / FVOCI / FVTPL theo SPPI + mô hình kinh doanh.</li>
+          <li>Nợ tài chính: thường AC; chỉ định FVTPL có phản ánh own-credit vào OCI.</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>Impairment – ECL (simplified cho AR)</b></summary>
+        <table>
+          <thead><tr><th>Bucket</th><th class="num">Số dư</th><th class="num">Tỷ lệ</th><th class="num">Dự phòng</th></tr></thead>
+          <tbody>
+            <tr><td>Không quá hạn</td><td class='num'>500,00</td><td class='num'>0.50%</td><td class='num'>2,50</td></tr>
+<tr><td>1–30 ngày</td><td class='num'>200,00</td><td class='num'>2.00%</td><td class='num'>4,00</td></tr>
+<tr><td>31–60 ngày</td><td class='num'>100,00</td><td class='num'>5.00%</td><td class='num'>5,00</td></tr>
+<tr><td>>60 ngày</td><td class='num'>50,00</td><td class='num'>10.00%</td><td class='num'>5,00</td></tr>
+            <tr><td><b>Tổng ECL</b></td><td></td><td></td><td class="num"><b>16,50</b></td></tr>
+          </tbody>
+        </table>
+      </details>
+      <div class="xlink"><a href="#IAS2">HTK áp dụng LCNRV (không ECL)</a></div>
+    </div>
+
+    <div class="card" id="IAS36">
+      <h2>IAS 36 – Impairment of Assets</h2>
+      <details open>
+        <summary><b>Recoverable amount</b> & <b>CGU</b></summary>
+        <ul><li>Recoverable = max(FVLCTS, VIU). Goodwill & vô hình life không xác định → test hàng năm.</li></ul>
+      </details>
+      <details open>
+        <summary><b>Ví dụ phân bổ tổn thất CGU</b></summary>
+        <ul>
+          <li>Carrying: PPE 900, ROU 200, Goodwill 100 ⇒ Tổng 1200 vs Recoverable 1050 → <b>Impairment 150</b>.</li>
+          <li>Phân bổ: Goodwill −100; còn lại 50 → PPE −40.91 (859.09), ROU −9.09 (190.91).</li>
+          <li>Reversal: không cho goodwill; tài sản khác khi có bằng chứng.</li>
+        </ul>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>IAS 37 – Provisions</h2>
+      <details open>
+        <summary><b>Recognition</b> & <b>Measurement</b></summary>
+        <ul>
+          <li>Present obligation + probable outflow + reliable estimate.</li>
+          <li>Expected value / Most likely; <b>chiết khấu</b> nếu dài hạn; <b>unwind</b> vào chi phí tài chính.</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>Ví dụ</b> – Expected value & PV</summary>
+        <ul>
+          <li>Kỳ vọng: <b>140.0</b>. PV (3 năm, 8%): <b>111.14</b>. Lãi hoàn nguyên năm 1: <b>8.89</b>.</li>
+          <li>Onerous: lập dự phòng phần chi phí không thể tránh khỏi.</li>
+          <li>Reimbursement: ghi nhận khi gần như chắc chắn sẽ nhận; không bù trừ với provision trên BCTC.</li>
+        </ul>
+      </details>
+      <div class="xlink"><a href="#IAS16">Dismantling cost – ghi nhận provision từ đầu (IAS 16) & unwind theo IAS 37</a></div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="wrap">
+  Kết nối: IAS 16 & IAS 38 tạo cơ sở cho kiểm tra IAS 36; IAS 37 xử lý nghĩa vụ ước tính (bao gồm tháo dỡ của IAS 16); IFRS 9 dùng ECL cho công cụ tài chính; IAS 2 dùng LCNRV riêng. • © Ngọc
+</footer>
+</body>
+</html>
